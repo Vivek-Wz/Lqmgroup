@@ -97,7 +97,18 @@
       "role": "2026-Present"
     },
     {
-      "enable_popup": false
+      "enable_popup": false,
+      "category": "Undergraduate Student",
+      "name": "Zhan Yu.",
+      "role": "2026- Present",
+      "photo": "/images/weixin-image_20261206124817_26_596.jpg"
+    },
+    {
+      "enable_popup": false,
+      "name": "Rongman Zhang",
+      "category": "Undergraduate Student",
+      "photo": "/images/weixin-image_20261204110605_6_595.jpg",
+      "role": "2026-Present"
     }
   ]
 }
