@@ -94,6 +94,9 @@
       "category": "Master Student",
       "photo": "/images/weixin-image_20260816171335_8_89.png",
       "name": "Jia Cheng Heng"
+    },
+    {
+      "enable_popup": false
     }
   ]
 }
