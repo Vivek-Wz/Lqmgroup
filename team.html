@@ -180,6 +180,9 @@
 
         <h2 class="section-header">Master Students</h2>
         <div class="grid-container" id="team-masters"></div>
+
+        <h2 class="section-header">Undergraduate Students</h2>
+        <div class="grid-container" id="team-undergraduates"></div>
     </div>
 
     <div id="special-modal" class="modal">
@@ -273,6 +276,7 @@
                 let postdocHTML = "";
                 let phdHTML = "";
                 let masterHTML = "";
+                let undergraduateHTML = "";
 
                data.members.forEach((member, index) => {
                     const imgPath = member.photo ? member.photo.replace(/^\//, '') : 'placeholder.jpg';
@@ -308,6 +312,8 @@
                         phdHTML += card;
                     } else if (category === "Master Student") {
                         masterHTML += card;
+                    } else if (category === "Undergraduate Student") {
+                        undergraduateHTML += card;
                     }
                 });
 
@@ -315,6 +321,7 @@
                 document.getElementById('team-postdocs').innerHTML = postdocHTML;
                 document.getElementById('team-phds').innerHTML = phdHTML;
                 document.getElementById('team-masters').innerHTML = masterHTML;
+                document.getElementById('team-undergraduates').innerHTML = undergraduateHTML;
             })
             .catch(error => console.log("Team data hasn't been created in the CMS yet.", error));
     </script>
