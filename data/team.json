@@ -88,6 +88,12 @@
       "category": "Master Student",
       "photo": "/images/weixin-image_20261205184927_7_509.jpg",
       "role": "PI : Ashok Mondal"
+    },
+    {
+      "enable_popup": false,
+      "category": "Master Student",
+      "photo": "/images/weixin-image_20260816171335_8_89.png",
+      "name": "Jia Cheng Heng"
     }
   ]
 }
